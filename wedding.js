@@ -2,13 +2,13 @@ window.wedding = {
   date: '2026-12-04',
   timeZone: 'America/Los_Angeles',
   ceremony: {
-    time: '',
+    time: '13:30',
     name: 'Hakone Estate and Gardens',
     address: '21000 Big Basin Way, Saratoga, CA 95070',
     mapsUrl: ''
   },
   reception: {
-    time: '',
+    time: '16:15',
     name: 'Porta Blu at Hotel Nia',
     address: '200 Independence Drive, Lobby Level, Menlo Park, CA 94025',
     mapsUrl: ''

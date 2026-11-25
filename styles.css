@@ -15,7 +15,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 clamp(1.2rem,6vw,6rem);min-height:76px;border-bottom:1px solid #ffffff66}
 .monogram{font:1.75rem/1 var(--serif);white-space:nowrap;text-decoration:none}
 .monogram span{font-style:italic;padding:0 .06em;color:inherit;opacity:.75}
-.nav-links{display:flex;gap:clamp(.9rem,4vw,3rem)}
+.nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 clamp(.65rem,3vw,3rem)}
 .nav-links a,.eyebrow,.button,.scroll-link{font-size:.875rem;letter-spacing:.13em;text-transform:uppercase}
 .nav-links a{display:flex;align-items:center;min-height:44px;text-decoration:none}
 .nav-links a:hover{text-decoration:underline}
@@ -48,6 +48,12 @@ h3{font-size:clamp(2.05rem,5vw,3.2rem)}
 .timeline li{padding:1.8rem 1rem;border-bottom:1px solid #b4a0b7}
 .timeline p{margin:.35rem 0}
 .map-link{display:inline-flex;align-items:center;min-height:44px}
+.schedule{background:#302637;color:var(--ivory)}
+.schedule h2{font-size:clamp(2.85rem,8vw,6rem)}
+.schedule-list{list-style:none;max-width:48rem;padding:0;margin:2rem auto 0;border-top:1px solid #ffffff45;text-align:left}
+.schedule-list li{display:grid;grid-template-columns:5.25rem 1fr;align-items:baseline;gap:clamp(.6rem,4vw,3rem);padding:clamp(.9rem,2vw,1.4rem) 0;border-bottom:1px solid #ffffff45}
+.schedule-list time{color:#eadac3;font-variant-numeric:tabular-nums}
+.schedule-list span{font:clamp(1.35rem,4vw,2.35rem)/1.15 var(--serif)}
 .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:2rem auto 0}
 .photo-grid>*:first-child{grid-column:span 2;aspect-ratio:4/3}
 .photo-grid button,.photo-placeholder{width:100%;aspect-ratio:4/5;border:0;background:#e5dae8;padding:0;overflow:hidden;display:grid;place-items:center;color:var(--muted)}
