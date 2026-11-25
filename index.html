@@ -7,7 +7,7 @@
   <meta name="description" content="The wedding invitation for Varshini and Pei, December 4, 2026.">
   <meta name="theme-color" content="#faf7f1">
   <title>Varshini &amp; Pei | Wedding Invitation</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=20261125">
   <script defer src="./wedding.js"></script>
   <script defer src="./invite.js"></script>
 </head>
@@ -17,7 +17,7 @@
     <img class="hero-photo" id="hero-photo" alt="" fetchpriority="high" hidden>
     <nav class="nav" aria-label="Main navigation">
       <a class="monogram" href="#top" aria-label="Varshini and Pei, home">V<span>&amp;</span>P</a>
-      <div class="nav-links"><a href="#details">Details</a><a href="#schedule">Schedule</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a></div>
+      <div class="nav-links"><a href="#details">Details</a><a href="#schedule">Schedule</a><a href="#save-the-date">Video</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a></div>
     </nav>
     <div class="hero-copy">
       <p class="eyebrow">Together with their families</p>
@@ -65,6 +65,16 @@
           <li><time datetime="17:00">5:00 PM</time><span>Toast Hour</span></li>
           <li><time datetime="18:00">6:00 PM</time><span>Dinner Starts</span></li>
         </ol>
+      </div>
+    </section>
+    <section class="section save-the-date" id="save-the-date" aria-labelledby="video-title">
+      <div class="wrap reveal">
+        <h2 id="video-title">Save the Date</h2>
+        <p><time class="wedding-date" datetime="2026-12-04">Friday, December 4, 2026</time></p>
+        <video class="save-the-date-video" controls playsinline preload="none" poster="./assets/save-the-date.jpg" width="1280" height="720" aria-labelledby="video-title">
+          <source src="./assets/save-the-date.mp4" type="video/mp4">
+          <a href="./assets/save-the-date.mp4">Download the Save the Date video</a>
+        </video>
       </div>
     </section>
     <section class="section gallery" id="gallery">
