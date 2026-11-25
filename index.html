@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="The wedding invitation for Varshini and Pei, December 4, 2026.">
+  <meta name="theme-color" content="#faf7f1">
+  <title>Varshini &amp; Pei | Wedding Invitation</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./wedding.js"></script>
+  <script defer src="./invite.js"></script>
+</head>
+<body>
+  <a class="skip" href="#invitation">Skip to invitation</a>
+  <header class="hero" id="top">
+    <img class="hero-photo" id="hero-photo" alt="" fetchpriority="high" hidden>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="monogram" href="#top" aria-label="Varshini and Pei, home">V<span>&amp;</span>P</a>
+      <div class="nav-links"><a href="#details">Details</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a></div>
+    </nav>
+    <div class="hero-copy">
+      <p class="eyebrow">Together with their families</p>
+      <h1>Varshini <em>&amp;</em> Pei</h1>
+      <p class="hero-date"><time class="wedding-date" datetime="2026-12-04">Friday, December 4, 2026</time></p>
+      <a class="button hero-button" href="#rsvp">RSVP</a>
+    </div>
+    <a class="scroll-link" href="#invitation">The invitation<span></span></a>
+  </header>
+  <main>
+    <section class="section invitation" id="invitation">
+      <div class="reveal">
+        <img class="sprig" src="./assets/sprig.svg" alt="" width="90" height="65">
+        <p class="eyebrow">The invitation</p>
+        <h2>Join us in celebration</h2>
+        <p class="intro">Please join us as we get married. We would love to share the ceremony, dinner, and an evening of celebration with the people we love.</p>
+        <div class="countdown" id="countdown" aria-label="Countdown to the wedding">
+          <div><span id="days">—</span>Days</div><div><span id="hours">—</span>Hours</div><div><span id="minutes">—</span>Minutes</div><div><span id="seconds">—</span>Seconds</div>
+        </div>
+        <p class="countdown-note" id="countdown-note">Counting down to wedding day in Pacific Time</p>
+        <button class="button outline" id="calendar" type="button">Add to Calendar</button>
+      </div>
+    </section>
+    <section class="section details" id="details">
+      <div class="wrap reveal">
+        <p class="eyebrow">Wedding details</p>
+        <h2>The Wedding Day</h2>
+        <p><time class="wedding-date" datetime="2026-12-04">Friday, December 4, 2026</time> · Pacific Time</p>
+        <ol class="timeline">
+          <li id="ceremony"><p class="eyebrow event-time">Time to be confirmed</p><h3>Ceremony</h3><p class="venue">Venue to be announced</p><p class="address" hidden></p><a class="map-link" hidden>Google Maps</a></li>
+          <li id="reception"><p class="eyebrow event-time">Time to be confirmed</p><h3>Reception</h3><p class="venue">Venue to be announced</p><p class="address" hidden></p><a class="map-link" hidden>Google Maps</a></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section gallery" id="gallery">
+      <div class="wrap reveal">
+        <p class="eyebrow">The gallery</p>
+        <h2>Varshini &amp; Pei</h2>
+        <div class="photo-grid" id="photos"><div class="photo-placeholder">Photo coming soon</div><div class="photo-placeholder">Photo coming soon</div><div class="photo-placeholder">Photo coming soon</div></div>
+      </div>
+    </section>
+    <section class="section rsvp" id="rsvp">
+      <div class="wrap reveal">
+        <img class="sprig" src="./assets/sprig.svg" alt="" width="90" height="65">
+        <h2>RSVP</h2>
+        <form id="rsvp-form" class="rsvp-form" method="post" aria-describedby="rsvp-instructions">
+          <p id="rsvp-instructions">Please use a different email address for each guest.</p>
+          <fieldset id="rsvp-fields">
+            <legend class="sr-only">Your reply</legend>
+            <div class="rsvp-contact">
+              <label>Full name<input name="name" autocomplete="name" required maxlength="100"></label>
+              <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+            </div>
+            <label>Will you attend?
+              <select name="attendance" required>
+                <option value="">Choose your reply</option>
+                <option value="yes">Joyfully accepts</option>
+                <option value="no">Regretfully declines</option>
+              </select>
+            </label>
+            <label id="rsvp-notes" hidden>Dietary requirements <span>(optional)</span>
+              <textarea name="notes" rows="3" maxlength="500" disabled></textarea>
+            </label>
+            <div hidden><label>Leave this field empty<input name="website" autocomplete="off" tabindex="-1"></label></div>
+            <button class="button" type="submit" disabled>Send RSVP</button>
+          </fieldset>
+          <p id="rsvp-status" role="status" aria-live="polite" aria-atomic="true">RSVPs will open soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><a class="monogram" href="#top" aria-label="Back to top">V<span>&amp;</span>P</a><p><time class="wedding-date" datetime="2026-12-04">Friday, December 4, 2026</time></p></footer>
+  <dialog id="lightbox" aria-label="Photo viewer"><form method="dialog"><button class="close" aria-label="Close photo">×</button></form><img id="lightbox-image" alt=""></dialog>
+</body>
+</html>
