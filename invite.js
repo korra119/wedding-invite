@@ -61,7 +61,8 @@ const eventTimeFormat = new Intl.DateTimeFormat('en-US', {
 });
 for (const [id, event] of Object.entries({ ceremony, reception })) {
   const row = get(id);
-  if (event.time) row.querySelector('.event-time').textContent = eventTimeFormat.format(localInstant(event.time));
+  const displayTime = event.arrivalTime || event.time;
+  if (displayTime) row.querySelector('.event-time').textContent = eventTimeFormat.format(localInstant(displayTime));
   if (event.name) row.querySelector('.venue').textContent = event.name;
   if (event.address) {
     const location = row.querySelector('.address');

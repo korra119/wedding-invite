@@ -3,6 +3,7 @@ window.wedding = {
   timeZone: 'America/Los_Angeles',
   ceremony: {
     time: '13:30',
+    arrivalTime: '13:00',
     name: 'Hakone Estate and Gardens',
     address: '21000 Big Basin Way, Saratoga, CA 95070',
     mapsUrl: ''
