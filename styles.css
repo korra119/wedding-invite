@@ -51,15 +51,15 @@ h3{font-size:clamp(2.05rem,5vw,3.2rem)}
 .schedule{background:var(--ink);color:var(--ivory)}
 .schedule h2{font-size:clamp(2.85rem,8vw,6rem);text-wrap:balance}
 .schedule h2+p{margin:0;color:#eadac3}
+.schedule-group{max-width:42rem;margin:2.5rem auto 0}
 .schedule-list{
-  --time-width:4.5rem;
+  --time-width:7rem;
   --marker-width:1rem;
   --column-gap:clamp(.45rem,2vw,1.25rem);
   position:relative;
   list-style:none;
-  max-width:32rem;
   padding:0;
-  margin:2rem auto 0;
+  margin:.75rem 0 0;
   text-align:left;
 }
 .schedule-list::before{
@@ -90,7 +90,7 @@ h3{font-size:clamp(2.05rem,5vw,3.2rem)}
   background:#eadac3;
   box-shadow:0 0 0 .25rem var(--ink);
 }
-.schedule-list time{
+.schedule-time{
   grid-column:1;
   grid-row:1;
   color:#eadac3;
@@ -100,11 +100,12 @@ h3{font-size:clamp(2.05rem,5vw,3.2rem)}
   text-align:right;
   white-space:nowrap;
 }
-.schedule-list span{
+.schedule-event{
   grid-column:3;
   grid-row:1;
   font:var(--event-size)/1.25 var(--serif);
 }
+.schedule-event small{display:block;margin-top:.25rem;color:#eadac3;font:.875rem/1.5 var(--sans)}
 .save-the-date{background:var(--lavender)}
 .save-the-date-video{
   display:block;

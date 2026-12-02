@@ -8,7 +8,7 @@ window.wedding = {
     mapsUrl: ''
   },
   reception: {
-    time: '16:15',
+    time: '16:30',
     name: 'Porta Blu at Hotel Nia',
     address: '200 Independence Drive, Lobby Level, Menlo Park, CA 94025',
     mapsUrl: ''

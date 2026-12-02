@@ -7,7 +7,7 @@
   <meta name="description" content="The wedding invitation for Varshini and Pei, December 4, 2026.">
   <meta name="theme-color" content="#faf7f1">
   <title>Varshini &amp; Pei | Wedding Invitation</title>
-  <link rel="stylesheet" href="./styles.css?v=20261125">
+  <link rel="stylesheet" href="./styles.css?v=20261201">
   <script defer src="./wedding.js"></script>
   <script defer src="./invite.js"></script>
 </head>
@@ -17,7 +17,7 @@
     <img class="hero-photo" id="hero-photo" alt="" fetchpriority="high" hidden>
     <nav class="nav" aria-label="Main navigation">
       <a class="monogram" href="#top" aria-label="Varshini and Pei, home">V<span>&amp;</span>P</a>
-      <div class="nav-links"><a href="#details">Details</a><a href="#schedule">Schedule</a><a href="#save-the-date">Video</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a></div>
+      <div class="nav-links"><a href="#details">Details</a><a href="#schedule">Schedule</a><a href="#save-the-date">Video</a><a href="#gallery">Gallery</a><a href="https://www.zola.com/registry/varshiniandpei">Registry</a><a href="#rsvp">RSVP</a></div>
     </nav>
     <div class="hero-copy">
       <p class="eyebrow">Together with their families</p>
@@ -56,15 +56,32 @@
       <div class="wrap reveal">
         <h2 id="schedule-title">Wedding Schedule</h2>
         <p>Pacific Time</p>
-        <ol class="schedule-list" role="list">
-          <li><time datetime="13:00">1:00 PM</time><span>Guest Arrival</span></li>
-          <li><time datetime="13:30">1:30 PM</time><span>Ceremony Starts</span></li>
-          <li><time datetime="14:00">2:00 PM</time><span>Group Photos</span></li>
-          <li><time datetime="15:30">3:30 PM</time><span>Head to Porta Blu</span></li>
-          <li><time datetime="16:15">4:15 PM</time><span>Cocktail Reception &amp; Snacks</span></li>
-          <li><time datetime="17:00">5:00 PM</time><span>Toast Hour</span></li>
-          <li><time datetime="18:00">6:00 PM</time><span>Dinner Starts</span></li>
-        </ol>
+        <div class="schedule-group">
+          <h3>Hakone</h3>
+          <ol class="schedule-list" role="list">
+            <li><div class="schedule-time"><time datetime="12:30">12:30</time>–<time datetime="13:00">1:00 PM</time></div><div class="schedule-event">Arrival at Hakone and setup</div></li>
+            <li><div class="schedule-time"><time datetime="13:00">1:00</time>–<time datetime="13:30">1:30 PM</time></div><div class="schedule-event">Rehearsal and couple photos in the Lower House area</div></li>
+            <li><div class="schedule-time"><time datetime="13:30">1:30</time>–<time datetime="13:45">1:45 PM</time></div><div class="schedule-event">Ceremony</div></li>
+            <li><div class="schedule-time"><time datetime="13:45">1:45</time>–<time datetime="14:00">2:00 PM</time></div><div class="schedule-event">Group photos</div></li>
+            <li><div class="schedule-time"><time datetime="14:00">2:00</time>–<time datetime="15:00">3:00 PM</time></div><div class="schedule-event">Couple photos<small>Guests can enjoy light refreshments, explore the grounds, and take photos.</small></div></li>
+          </ol>
+        </div>
+        <div class="schedule-group">
+          <h3>Travel</h3>
+          <ol class="schedule-list" role="list">
+            <li><div class="schedule-time"><time datetime="15:00">3:00</time>–<time datetime="15:30">3:30 PM</time></div><div class="schedule-event">Outfit change and departure for Porta Blu</div></li>
+            <li><div class="schedule-time"><time datetime="15:30">3:30</time>–<time datetime="16:30">4:30 PM</time></div><div class="schedule-event">Arrival at Porta Blu</div></li>
+          </ol>
+        </div>
+        <div class="schedule-group">
+          <h3>Reception</h3>
+          <ol class="schedule-list" role="list">
+            <li><div class="schedule-time"><time datetime="16:30">4:30</time>–<time datetime="17:00">5:00 PM</time></div><div class="schedule-event">Cocktails and snacks</div></li>
+            <li><div class="schedule-time"><time datetime="17:00">5:00</time>–<time datetime="17:30">5:30 PM</time></div><div class="schedule-event">Cake cutting and champagne toast</div></li>
+            <li><div class="schedule-time"><time datetime="17:30">5:30</time>–<time datetime="18:00">6:00 PM</time></div><div class="schedule-event">Move into the reception room<small>Guests order food, the game begins, and the photographer leaves.</small></div></li>
+            <li><div class="schedule-time"><time datetime="18:00">6:00</time>–<time datetime="21:00">9:00 PM</time></div><div class="schedule-event">Dinner, slideshow, and music</div></li>
+          </ol>
+        </div>
       </div>
     </section>
     <section class="section save-the-date" id="save-the-date" aria-labelledby="video-title">
